@@ -1,0 +1,6 @@
+# Copie este arquivo para local.properties apenas se quiser declarar manualmente o SDK Android.
+# Em geral, o Android Studio cria local.properties automaticamente.
+# Exemplo Windows:
+# sdk.dir=C\\:\\Users\\SEU_USUARIO\\AppData\\Local\\Android\\Sdk
+# Exemplo Linux:
+# sdk.dir=/home/seu_usuario/Android/Sdk
