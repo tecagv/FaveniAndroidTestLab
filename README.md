@@ -39,15 +39,6 @@ FaveniAndroidTestLab/
 └── gradle/libs.versions.toml
 ```
 
-## Como abrir no Android Studio
-
-1. Extraia o arquivo ZIP.
-2. Abra o Android Studio.
-3. Clique em **File > Open**.
-4. Selecione a pasta `FaveniAndroidTestLab`.
-5. Aguarde o **Gradle Sync**.
-6. Execute o app no emulador ou dispositivo físico.
-
 O projeto usa:
 
 - Kotlin 2.0.21
